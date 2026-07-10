@@ -1,11 +1,17 @@
-# Srijan Verma Portfolio
+# Srijanverse 🚀
 
-Personal portfolio website showcasing my skills, projects, education, leadership experience, certifications, and mini-games.
+My personal developer portfolio showcasing my projects, technical skills, education, leadership experience, certifications, and interactive mini-games.
 
-## Run locally
+## 🌐 Live Portfolio
 
-Open `index.html` in your browser.
+🚀 **Live Website:** https://srijanverse.vercel.app/
 
-## Author
+## 🛠️ Tech
 
-Srijan Verma
+HTML • CSS • JavaScript
+
+## 👨‍💻 Author
+
+**Srijan Verma**
+
+GitHub: srijan140988
